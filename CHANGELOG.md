@@ -25,5 +25,9 @@ the [GitHub releases page](https://github.com/sebastienrousseau/password-generat
 
 ### Changed
 
+- **Shared CI pinned by commit SHA**: the `sebastienrousseau/pipelines`
+  workflows are called at the v0.0.6 commit instead of `@main`, so a
+  push to pipelines no longer changes this repository's CI without
+  review; Dependabot moves the pin.
 - **Breaking: the MSRV is now Rust 1.89** (was 1.77), one floor shared
   with the maintainer's other Rust crates. The code itself needs 1.77.
