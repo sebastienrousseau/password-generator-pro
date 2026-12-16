@@ -19,6 +19,9 @@ the [GitHub releases page](https://github.com/sebastienrousseau/password-generat
   GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4, GHSA-37g9-w4hg-h9qr). The pnpm overrides now floor each above its
   advisory. minimatch GHSA-3924-r96c-gp9w (low, fixed in 11.0.10) waits
   for 11.0.10 to clear the seven-day release-age cooldown.
+- **serde_json 1.0.157** (RUSTSEC-2026-0649, RUSTSEC-2026-0650,
+  RUSTSEC-2026-0659), moved in Cargo.lock; it comes in through tauri,
+  and the three advisories failed `cargo audit`.
 - **Still open**: glib 0.18.5 (GHSA-wrw7-89jp-8q8g, fixed in 0.20). It
   comes from gtk 0.18, which every current Tauri 2 release requires on
   Linux, so it moves when Tauri does.
