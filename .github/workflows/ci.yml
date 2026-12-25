@@ -28,7 +28,7 @@ jobs:
   # TypeScript/Svelte frontend CI
   node-ci:
     name: Node CI
-    uses: sebastienrousseau/pipelines/.github/workflows/node-ci.yml@b73a5af562ddcf95b021cbafd22a583a78dde4a4 # v0.0.6
+    uses: sebastienrousseau/pipelines/.github/workflows/node-ci.yml@bc5f32fbf640915cb3fb56a9cf907f308f80fcc6 # v0.0.8
     with:
       node-version: '22'
       package-manager: 'pnpm'
