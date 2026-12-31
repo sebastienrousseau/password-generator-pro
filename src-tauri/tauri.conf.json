@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "Password Generator Pro",
-  "version": "0.0.7",
+  "version": "0.0.10",
   "identifier": "com.sebastienrousseau.password-generator-pro",
   "build": {
     "beforeBuildCommand": "pnpm run build:web",

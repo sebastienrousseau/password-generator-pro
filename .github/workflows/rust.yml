@@ -2,6 +2,9 @@ name: ❯ Rust Tests (CI)
 
 on: [push, pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   rust:
     strategy:

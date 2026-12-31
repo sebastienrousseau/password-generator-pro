@@ -229,8 +229,7 @@ mod tests {
         let generated = generate_password(4, "-").expect("generation should succeed");
         assert!(
             generated.password.contains('-'),
-            "expected the separator in {:?}",
-            generated.password
+            "expected the separator between the words"
         );
     }
 

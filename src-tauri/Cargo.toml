@@ -21,7 +21,7 @@ name = "password-generator-pro"
 readme = "README.md"
 repository = "https://github.com/sebastienrousseau/password-generator-pro"
 rust-version = "1.89"
-version = "0.0.7"
+version = "0.0.10"
 
 [lib]
 # A library plus a thin binary: integration tests cannot link against a
