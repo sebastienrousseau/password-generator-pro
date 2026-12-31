@@ -3,6 +3,35 @@
 Notable changes to `password-generator-pro`. Earlier releases are described on
 the [GitHub releases page](https://github.com/sebastienrousseau/password-generator-pro/releases).
 
+## [0.0.10] - Unreleased
+
+### Security
+
+- **ws 8.23.4, minimatch 11.0.22, postcss-selector-parser 7.2.1,
+  semver 7.8.6** (GHSA-rx28-c24h-x234, GHSA-w7p6-25gg-jppr,
+  GHSA-8862-65x6-997w, GHSA-25qv-j4h4-x525, GHSA-3924-r96c-gp9w,
+  GHSA-49wm-jrhm-7jr8, GHSA-2mvf-44v5-7m6v, GHSA-x3pc-7mcg-p4r2,
+  GHSA-67xj-gfww-g738, GHSA-rfgr-cjwv-66j6). All four are development
+  tools.
+- **rustix 1.1.6, tokio 1.53.4** (RUSTSEC-2026-0486, RUSTSEC-2026-0386),
+  and new releases of serde, chacha20, clipboard-win and
+  pin-project-lite in the place of yanked ones.
+- **Still open**: minimatch GHSA-p9q2-3w37-w9wr and GHSA-69rp-mmxg-f33g.
+  Their fix, 11.0.25, is younger than seven days. tao 0.35.3
+  (RUSTSEC-2026-0717, fixed in 0.37.2) moves when Tauri does.
+
+### Fixed
+
+- **A push no longer changes a release**: the build workflow uploaded
+  its files to the release on every push, and so replaced those of the
+  public 0.0.7 release. It now publishes for a version tag only.
+
+### Changed
+
+- The workflows ask GitHub for read access only, except the job that
+  uploads to a release.
+- tauri-action 1 and the shared Node workflow of pipelines 0.0.8.
+
 ## [0.0.9] - Unreleased
 
 ### Security
